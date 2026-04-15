@@ -1,0 +1,798 @@
+[INFO] 2026-04-15 14:54:55 : [server] Listening on port 9000 (ETP/1.0)
+[INFO] 2026-04-15 14:55:14 : [server] Connection from 127.0.0.1:41396
+[INFO] 2026-04-15 14:55:14 : [server] CONNECT from client-id="cpp-client-01" seq=0
+[INFO] 2026-04-15 14:55:14 : [server] Sent CONNECT_ACK
+[INFO] 2026-04-15 14:55:14 : [server] Received PING seq=1
+[INFO] 2026-04-15 14:55:14 : [server] Sent PONG
+[INFO] 2026-04-15 14:55:14 : [server] Received DATA seq=2
+[INFO] 2026-04-15 14:55:14 : [server] DATA payload (14 bytes): "hello, server!"
+[INFO] 2026-04-15 14:55:14 : [server] Sent DATA_ACK
+[INFO] 2026-04-15 14:55:14 : [server] Received DATA seq=3
+[INFO] 2026-04-15 14:55:14 : [server] DATA payload (19 bytes): "the quick brown fox"
+[INFO] 2026-04-15 14:55:14 : [server] Sent DATA_ACK
+[INFO] 2026-04-15 14:55:14 : [server] Received DATA seq=4
+[INFO] 2026-04-15 14:55:14 : [server] DATA payload (28 bytes): "elementary transfer protocol"
+[INFO] 2026-04-15 14:55:14 : [server] Sent DATA_ACK
+[INFO] 2026-04-15 14:55:14 : [server] Received DISCONNECT seq=5
+[WARN] 2026-04-15 14:55:14 : [server] Client sent DISCONNECT - closing session
+[WARN] 2026-04-15 14:55:14 : [server] Connection with 127.0.0.1:41396 closed
+[INFO] 2026-04-15 15:36:26 : [server] Listening on port 9000 (ETP/1.0)
+[INFO] 2026-04-15 15:36:34 : [client] Connecting to server...
+[INFO] 2026-04-15 15:36:34 : [client] Connected to server
+[INFO] 2026-04-15 15:36:34 : [server] Connection from 127.0.0.1:34450
+[INFO] 2026-04-15 15:36:34 : [client] Sending CONNECT
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Payload size: 13
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 2763656236
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Sent packet, size: 28
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Receiving packet, size: 28
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Buffer size: 28
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Length: 13
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Received checksum: 2763656236
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 2763656236
+[INFO] 2026-04-15 15:36:34 : [server] CONNECT from client-id="cpp-client-01" seq=0
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Payload size: 23
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 1800105348
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Receiving packet, size: 38
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Sent packet, size: 38
+[INFO] 2026-04-15 15:36:34 : [server] Sent CONNECT_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Buffer size: 38
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Length: 23
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Received checksum: 1800105348
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 1800105348
+[INFO] 2026-04-15 15:36:34 : [client] Received CONNECT_ACK
+[INFO] 2026-04-15 15:36:34 : [client] Sending DATA
+[DEBUG] 2026-04-15 15:36:34 : [client] Payload: hello, server!
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 3238049380
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Receiving packet, size: 29
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Length: 14
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Received checksum: 3238049380
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 3238049380
+[INFO] 2026-04-15 15:36:34 : [server] Received DATA seq=1
+[INFO] 2026-04-15 15:36:34 : [server] DATA payload (14 bytes): "hello, server!"
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 477664458
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Receiving packet, size: 29
+[INFO] 2026-04-15 15:36:34 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Length: 14
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Received checksum: 477664458
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 477664458
+[INFO] 2026-04-15 15:36:34 : [client] Received DATA_ACK
+[INFO] 2026-04-15 15:36:34 : [client] Sending DATA
+[DEBUG] 2026-04-15 15:36:34 : [client] Payload: the quick brown fox
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Payload size: 19
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 1923959414
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Sent packet, size: 34
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Receiving packet, size: 34
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Buffer size: 34
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Length: 19
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Received checksum: 1923959414
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 1923959414
+[INFO] 2026-04-15 15:36:34 : [server] Received DATA seq=2
+[INFO] 2026-04-15 15:36:34 : [server] DATA payload (19 bytes): "the quick brown fox"
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Payload size: 19
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 2940710326
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Sent packet, size: 34
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Receiving packet, size: 34
+[INFO] 2026-04-15 15:36:34 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Buffer size: 34
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Length: 19
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Received checksum: 2940710326
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 2940710326
+[INFO] 2026-04-15 15:36:34 : [client] Received DATA_ACK
+[INFO] 2026-04-15 15:36:34 : [client] Sending DATA
+[DEBUG] 2026-04-15 15:36:34 : [client] Payload: elementary transfer protocol
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 3691496813
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Sent packet, size: 43
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Receiving packet, size: 43
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Length: 28
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Received checksum: 3691496813
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 3691496813
+[INFO] 2026-04-15 15:36:34 : [server] Received DATA seq=3
+[INFO] 2026-04-15 15:36:34 : [server] DATA payload (28 bytes): "elementary transfer protocol"
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 1510230964
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Receiving packet, size: 43
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Sent packet, size: 43
+[INFO] 2026-04-15 15:36:34 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Length: 28
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Received checksum: 1510230964
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 1510230964
+[INFO] 2026-04-15 15:36:34 : [client] Received DATA_ACK
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Payload size: 0
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 2059537705
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Receiving packet, size: 15
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Sent packet, size: 15
+[WARN] 2026-04-15 15:36:34 : [client] Disconnected
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Buffer size: 15
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Length: 0
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Received checksum: 2059537705
+[DEBUG] 2026-04-15 15:36:34 : [protocol] Computed checksum: 2059537705
+[INFO] 2026-04-15 15:36:34 : [server] Received DISCONNECT seq=4
+[WARN] 2026-04-15 15:36:34 : [server] Client sent DISCONNECT - closing session
+[WARN] 2026-04-15 15:36:34 : [server] Connection with 127.0.0.1:34450 closed
+[INFO] 2026-04-15 15:43:02 : [server] Listening on port 9000 (ETP/1.0)
+[INFO] 2026-04-15 15:43:08 : [client] Connecting to server...
+[INFO] 2026-04-15 15:43:08 : [client] Connected to server
+[INFO] 2026-04-15 15:43:08 : [server] Connection from 127.0.0.1:35844
+[INFO] 2026-04-15 15:43:08 : [client] Sending CONNECT
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Payload size: 13
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 2763656236
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Sent packet, size: 28
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Receiving packet, size: 28
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Buffer size: 28
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Length: 13
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Received checksum: 2763656236
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 2763656236
+[INFO] 2026-04-15 15:43:08 : [server] CONNECT from client-id="cpp-client-01" seq=0
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Payload size: 23
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 1800105348
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Sent packet, size: 38
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Receiving packet, size: 38
+[INFO] 2026-04-15 15:43:08 : [server] Sent CONNECT_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Buffer size: 38
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Length: 23
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Received checksum: 1800105348
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 1800105348
+[INFO] 2026-04-15 15:43:08 : [client] Received CONNECT_ACK
+[INFO] 2026-04-15 15:43:08 : [client] Sending DATA
+[DEBUG] 2026-04-15 15:43:08 : [client] Payload: hello, server!
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 3238049380
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Receiving packet, size: 29
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Length: 14
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Received checksum: 3238049380
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 3238049380
+[INFO] 2026-04-15 15:43:08 : [server] Received DATA seq=1
+[INFO] 2026-04-15 15:43:08 : [server] DATA payload (14 bytes): "hello, server!"
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 477664458
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Receiving packet, size: 29
+[INFO] 2026-04-15 15:43:08 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Length: 14
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Received checksum: 477664458
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 477664458
+[INFO] 2026-04-15 15:43:08 : [client] Received DATA_ACK
+[INFO] 2026-04-15 15:43:08 : [client] Sending DATA
+[DEBUG] 2026-04-15 15:43:08 : [client] Payload: the quick brown fox
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Payload size: 19
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 1923959414
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Sent packet, size: 34
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Receiving packet, size: 34
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Buffer size: 34
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Length: 19
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Received checksum: 1923959414
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 1923959414
+[INFO] 2026-04-15 15:43:08 : [server] Received DATA seq=2
+[INFO] 2026-04-15 15:43:08 : [server] DATA payload (19 bytes): "the quick brown fox"
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Payload size: 19
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 2940710326
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Sent packet, size: 34
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Receiving packet, size: 34
+[INFO] 2026-04-15 15:43:08 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Buffer size: 34
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Length: 19
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Received checksum: 2940710326
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 2940710326
+[INFO] 2026-04-15 15:43:08 : [client] Received DATA_ACK
+[INFO] 2026-04-15 15:43:08 : [client] Sending DATA
+[DEBUG] 2026-04-15 15:43:08 : [client] Payload: elementary transfer protocol
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 3691496813
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Sent packet, size: 43
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Receiving packet, size: 43
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Length: 28
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Received checksum: 3691496813
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 3691496813
+[INFO] 2026-04-15 15:43:08 : [server] Received DATA seq=3
+[INFO] 2026-04-15 15:43:08 : [server] DATA payload (28 bytes): "elementary transfer protocol"
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 1510230964
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Sent packet, size: 43
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Receiving packet, size: 43
+[INFO] 2026-04-15 15:43:08 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Length: 28
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Received checksum: 1510230964
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 1510230964
+[INFO] 2026-04-15 15:43:08 : [client] Received DATA_ACK
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Payload size: 0
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 2059537705
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Sent packet, size: 15
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Receiving packet, size: 15
+[WARN] 2026-04-15 15:43:08 : [client] Disconnected
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Buffer size: 15
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Length: 0
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Received checksum: 2059537705
+[DEBUG] 2026-04-15 15:43:08 : [protocol] Computed checksum: 2059537705
+[INFO] 2026-04-15 15:43:08 : [server] Received DISCONNECT seq=4
+[WARN] 2026-04-15 15:43:08 : [server] Client sent DISCONNECT - closing session
+[WARN] 2026-04-15 15:43:08 : [server] Connection with 127.0.0.1:35844 closed
+[INFO] 2026-04-15 17:50:22 : [server] Listening on port 9000 (ETP/1.0)
+[INFO] 2026-04-15 17:50:46 : [client] Connecting to server...
+[INFO] 2026-04-15 17:50:46 : [client] Connected to server
+[INFO] 2026-04-15 17:50:46 : [server] Connection from 127.0.0.1:48790
+[INFO] 2026-04-15 17:50:46 : [client] Sending CONNECT
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Payload size: 13
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Computed checksum: 2763656236
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Sent packet, size: 28
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Receiving packet, size: 28
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Buffer size: 28
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Length: 13
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Received checksum: 2763656236
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Computed checksum: 2763656236
+[INFO] 2026-04-15 17:50:46 : [server] CONNECT from client-id="cpp-client-01" seq=0
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Payload size: 23
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Computed checksum: 1800105348
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Sent packet, size: 38
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Receiving packet, size: 38
+[INFO] 2026-04-15 17:50:46 : [server] Sent CONNECT_ACK
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Buffer size: 38
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Length: 23
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Received checksum: 1800105348
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Computed checksum: 1800105348
+[INFO] 2026-04-15 17:50:46 : [client] Received CONNECT_ACK
+[INFO] 2026-04-15 17:50:46 : [client] Sending DATA
+[DEBUG] 2026-04-15 17:50:46 : [client] Payload: hello, server!
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Computed checksum: 3238049380
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Receiving packet, size: 29
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Length: 14
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Received checksum: 3238049380
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Computed checksum: 3238049380
+[INFO] 2026-04-15 17:50:46 : [server] Received DATA seq=1
+[INFO] 2026-04-15 17:50:46 : [server] DATA payload (14 bytes): "hello, server!"
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Computed checksum: 477664458
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Receiving packet, size: 29
+[INFO] 2026-04-15 17:50:46 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Length: 14
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Received checksum: 477664458
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Computed checksum: 477664458
+[INFO] 2026-04-15 17:50:46 : [client] Received DATA_ACK
+[INFO] 2026-04-15 17:50:46 : [client] Sending DATA
+[DEBUG] 2026-04-15 17:50:46 : [client] Payload: the quick brown fox
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Payload size: 19
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Computed checksum: 1923959414
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Sent packet, size: 34
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Receiving packet, size: 34
+[DEBUG] 2026-04-15 17:50:46 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Buffer size: 34
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Length: 19
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Received checksum: 1923959414
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Computed checksum: 1923959414
+[INFO] 2026-04-15 17:50:47 : [server] Received DATA seq=2
+[INFO] 2026-04-15 17:50:47 : [server] DATA payload (19 bytes): "the quick brown fox"
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Payload size: 19
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Computed checksum: 2940710326
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Sent packet, size: 34
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Receiving packet, size: 34
+[INFO] 2026-04-15 17:50:47 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Buffer size: 34
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Length: 19
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Received checksum: 2940710326
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Computed checksum: 2940710326
+[INFO] 2026-04-15 17:50:47 : [client] Received DATA_ACK
+[INFO] 2026-04-15 17:50:47 : [client] Sending DATA
+[DEBUG] 2026-04-15 17:50:47 : [client] Payload: elementary transfer protocol
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Computed checksum: 3691496813
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Sent packet, size: 43
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Receiving packet, size: 43
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Length: 28
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Received checksum: 3691496813
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Computed checksum: 3691496813
+[INFO] 2026-04-15 17:50:47 : [server] Received DATA seq=3
+[INFO] 2026-04-15 17:50:47 : [server] DATA payload (28 bytes): "elementary transfer protocol"
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Computed checksum: 1510230964
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Sent packet, size: 43
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Receiving packet, size: 43
+[INFO] 2026-04-15 17:50:47 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Length: 28
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Received checksum: 1510230964
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Computed checksum: 1510230964
+[INFO] 2026-04-15 17:50:47 : [client] Received DATA_ACK
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Payload size: 0
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Computed checksum: 2059537705
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Sent packet, size: 15
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Receiving packet, size: 15
+[WARN] 2026-04-15 17:50:47 : [client] Disconnected
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Buffer size: 15
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Length: 0
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Received checksum: 2059537705
+[DEBUG] 2026-04-15 17:50:47 : [protocol] Computed checksum: 2059537705
+[INFO] 2026-04-15 17:50:47 : [server] Received DISCONNECT seq=4
+[WARN] 2026-04-15 17:50:47 : [server] Client sent DISCONNECT - closing session
+[WARN] 2026-04-15 17:50:47 : [server] Connection with 127.0.0.1:48790 closed
+[INFO] 2026-04-15 17:54:39 : [server] Listening on port 9000 (ETP/1.0)
+[INFO] 2026-04-15 17:54:48 : [client] Connecting to server...
+[INFO] 2026-04-15 17:54:48 : [client] Connected to server
+[INFO] 2026-04-15 17:54:48 : [server] Connection from 127.0.0.1:42042
+[INFO] 2026-04-15 17:54:48 : [client] Sending CONNECT
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Payload size: 9
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3854641610
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Sent packet, size: 24
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Receiving packet, size: 24
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Buffer size: 24
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Length: 9
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Received checksum: 3854641610
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3854641610
+[INFO] 2026-04-15 17:54:48 : [server] CONNECT from client-id="Client-01" seq=0
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Payload size: 19
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3194679713
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Receiving packet, size: 34
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Sent packet, size: 34
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Deserializing packet
+[INFO] 2026-04-15 17:54:48 : [server] Sent CONNECT_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Buffer size: 34
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Length: 19
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Received checksum: 3194679713
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3194679713
+[INFO] 2026-04-15 17:54:48 : [client] Received CONNECT_ACK
+[INFO] 2026-04-15 17:54:48 : [client] Sending DATA
+[DEBUG] 2026-04-15 17:54:48 : [client] Payload: hello, server!
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3238049380
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Receiving packet, size: 29
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Length: 14
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Received checksum: 3238049380
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3238049380
+[INFO] 2026-04-15 17:54:48 : [server] Received DATA seq=1
+[INFO] 2026-04-15 17:54:48 : [server] DATA payload (14 bytes): "hello, server!"
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 477664458
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Receiving packet, size: 29
+[INFO] 2026-04-15 17:54:48 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Length: 14
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Received checksum: 477664458
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 477664458
+[INFO] 2026-04-15 17:54:48 : [client] Received DATA_ACK
+[INFO] 2026-04-15 17:54:48 : [client] Sending DATA
+[DEBUG] 2026-04-15 17:54:48 : [client] Payload: get ready for message transfer
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Payload size: 30
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3380014120
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Sent packet, size: 45
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Receiving packet, size: 45
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Buffer size: 45
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Length: 30
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Received checksum: 3380014120
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3380014120
+[INFO] 2026-04-15 17:54:48 : [server] Received DATA seq=2
+[INFO] 2026-04-15 17:54:48 : [server] DATA payload (30 bytes): "get ready for message transfer"
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Payload size: 30
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 645243591
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Sent packet, size: 45
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Receiving packet, size: 45
+[INFO] 2026-04-15 17:54:48 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Buffer size: 45
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Length: 30
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Received checksum: 645243591
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 645243591
+[INFO] 2026-04-15 17:54:48 : [client] Received DATA_ACK
+[INFO] 2026-04-15 17:54:48 : [client] Sending DATA
+[DEBUG] 2026-04-15 17:54:48 : [client] Payload: elementary transfer protocol
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3691496813
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Sent packet, size: 43
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Receiving packet, size: 43
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Length: 28
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Received checksum: 3691496813
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 3691496813
+[INFO] 2026-04-15 17:54:48 : [server] Received DATA seq=3
+[INFO] 2026-04-15 17:54:48 : [server] DATA payload (28 bytes): "elementary transfer protocol"
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 1510230964
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Sent packet, size: 43
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Receiving packet, size: 43
+[INFO] 2026-04-15 17:54:48 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Length: 28
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Received checksum: 1510230964
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 1510230964
+[INFO] 2026-04-15 17:54:48 : [client] Received DATA_ACK
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Payload size: 0
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 2059537705
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Sent packet, size: 15
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Receiving packet, size: 15
+[WARN] 2026-04-15 17:54:48 : [client] Disconnected
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Buffer size: 15
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Length: 0
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Received checksum: 2059537705
+[DEBUG] 2026-04-15 17:54:48 : [protocol] Computed checksum: 2059537705
+[INFO] 2026-04-15 17:54:48 : [server] Received DISCONNECT seq=4
+[WARN] 2026-04-15 17:54:48 : [server] Client sent DISCONNECT - closing session
+[WARN] 2026-04-15 17:54:48 : [server] Connection with 127.0.0.1:42042 closed
+[INFO] 2026-04-15 18:01:19 : [server] Listening on port 9000 (ETP/1.0)
+[INFO] 2026-04-15 18:01:35 : [client] Connecting to server...
+[INFO] 2026-04-15 18:01:35 : [client] Connected to server
+[INFO] 2026-04-15 18:01:35 : [server] Connection from 127.0.0.1:47234
+[INFO] 2026-04-15 18:01:35 : [client] Sending CONNECT
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Payload size: 9
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3854641610
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Sent packet, size: 24
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Receiving packet, size: 24
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Buffer size: 24
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: CONNECT
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Length: 9
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Received checksum: 3854641610
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3854641610
+[INFO] 2026-04-15 18:01:35 : [server] CONNECT from client-id="Client-01" seq=0
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Payload size: 19
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3194679713
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Sent packet, size: 34
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Receiving packet, size: 34
+[INFO] 2026-04-15 18:01:35 : [server] Sent CONNECT_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Buffer size: 34
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: CONNECT_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 0
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Length: 19
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Received checksum: 3194679713
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3194679713
+[INFO] 2026-04-15 18:01:35 : [client] Received CONNECT_ACK
+[INFO] 2026-04-15 18:01:35 : [client] Sending DATA
+[DEBUG] 2026-04-15 18:01:35 : [client] Payload: hello, server!
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3238049380
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Receiving packet, size: 29
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Length: 14
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Received checksum: 3238049380
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3238049380
+[INFO] 2026-04-15 18:01:35 : [server] Received DATA seq=1
+[INFO] 2026-04-15 18:01:35 : [server] DATA payload (14 bytes): "hello, server!"
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Payload size: 14
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 477664458
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Sent packet, size: 29
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Receiving packet, size: 29
+[INFO] 2026-04-15 18:01:35 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Buffer size: 29
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 1
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Length: 14
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Received checksum: 477664458
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 477664458
+[INFO] 2026-04-15 18:01:35 : [client] Received DATA_ACK
+[INFO] 2026-04-15 18:01:35 : [client] Sending DATA
+[DEBUG] 2026-04-15 18:01:35 : [client] Payload: get ready for message transfer
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Payload size: 30
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3380014120
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Sent packet, size: 45
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Receiving packet, size: 45
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Buffer size: 45
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Length: 30
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Received checksum: 3380014120
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3380014120
+[INFO] 2026-04-15 18:01:35 : [server] Received DATA seq=2
+[INFO] 2026-04-15 18:01:35 : [server] DATA payload (30 bytes): "get ready for message transfer"
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Payload size: 30
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 645243591
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Sent packet, size: 45
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Receiving packet, size: 45
+[INFO] 2026-04-15 18:01:35 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Buffer size: 45
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 2
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Length: 30
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Received checksum: 645243591
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 645243591
+[INFO] 2026-04-15 18:01:35 : [client] Received DATA_ACK
+[INFO] 2026-04-15 18:01:35 : [client] Sending DATA
+[DEBUG] 2026-04-15 18:01:35 : [client] Payload: elementary transfer protocol
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3691496813
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Sent packet, size: 43
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Receiving packet, size: 43
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Length: 28
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Received checksum: 3691496813
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 3691496813
+[INFO] 2026-04-15 18:01:35 : [server] Received DATA seq=3
+[INFO] 2026-04-15 18:01:35 : [server] DATA payload (28 bytes): "elementary transfer protocol"
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Payload size: 28
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 1510230964
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Sent packet, size: 43
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Receiving packet, size: 43
+[INFO] 2026-04-15 18:01:35 : [server] Sent DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Buffer size: 43
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 3
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Length: 28
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Received checksum: 1510230964
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 1510230964
+[INFO] 2026-04-15 18:01:35 : [client] Received DATA_ACK
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Serializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Payload size: 0
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 2059537705
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Sent packet, size: 15
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Receiving packet, size: 15
+[WARN] 2026-04-15 18:01:35 : [client] Disconnected
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Deserializing packet
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Buffer size: 15
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Type: DISCONNECT
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Seq: 4
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Length: 0
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Received checksum: 2059537705
+[DEBUG] 2026-04-15 18:01:35 : [protocol] Computed checksum: 2059537705
+[INFO] 2026-04-15 18:01:35 : [server] Received DISCONNECT seq=4
+[WARN] 2026-04-15 18:01:35 : [server] Client sent DISCONNECT - closing session
+[WARN] 2026-04-15 18:01:35 : [server] Connection with 127.0.0.1:47234 closed
